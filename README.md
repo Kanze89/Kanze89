@@ -47,6 +47,9 @@
 ## 📌 Featured projects
 
 <p align="center">
+  <a href="https://github.com/Kanze89/unitel-bus-stop-display">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=unitel-bus-stop-display&theme=tokyonight&hide_border=true" />
+  </a>
   <a href="https://github.com/Kanze89/unitel-ai-photobooths">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=unitel-ai-photobooths&theme=tokyonight&hide_border=true" />
   </a>

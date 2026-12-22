@@ -53,18 +53,6 @@
   <a href="https://github.com/Kanze89/sound-reactive-led-spheres">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=sound-reactive-led-spheres&theme=tokyonight&hide_border=true" />
   </a>
-  <a href="https://github.com/Kanze89/adscraper">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=adscraper&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Kanze89/halloween">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=halloween&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Kanze89/ai-photo-search">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=ai-photo-search&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Kanze89/touchdesigner1">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=touchdesigner1&theme=tokyonight&hide_border=true" />
-  </a>
 </p>
 
 ## 📊 GitHub stats

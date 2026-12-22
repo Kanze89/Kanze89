@@ -47,6 +47,9 @@
 ## 📌 Featured projects
 
 <p align="center">
+  <a href="https://github.com/Kanze89/sound-reactive-led-spheres">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=sound-reactive-led-spheres&theme=tokyonight&hide_border=true" />
+  </a>
   <a href="https://github.com/Kanze89/adscraper">
     <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=adscraper&theme=tokyonight&hide_border=true" />
   </a>

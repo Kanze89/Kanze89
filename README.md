@@ -47,18 +47,11 @@
 ## 📌 Featured projects
 
 <p align="center">
-  <a href="https://github.com/Kanze89/looktv-end-credits">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=looktv-end-credits&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Kanze89/unitel-bus-stop-display">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=unitel-bus-stop-display&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Kanze89/unitel-ai-photobooths">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=unitel-ai-photobooths&theme=tokyonight&hide_border=true" />
-  </a>
-  <a href="https://github.com/Kanze89/sound-reactive-led-spheres">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=Kanze89&repo=sound-reactive-led-spheres&theme=tokyonight&hide_border=true" />
-  </a>
+  <a href="https://github.com/Kanze89/looktv-end-credits"><img src="assets/featured/looktv-end-credits.svg" width="400" alt="looktv-end-credits" /></a>
+  <a href="https://github.com/Kanze89/unitel-bus-stop-display"><img src="assets/featured/unitel-bus-stop-display.svg" width="400" alt="unitel-bus-stop-display" /></a>
+  <br />
+  <a href="https://github.com/Kanze89/unitel-ai-photobooths"><img src="assets/featured/unitel-ai-photobooths.svg" width="400" alt="unitel-ai-photobooths" /></a>
+  <a href="https://github.com/Kanze89/sound-reactive-led-spheres"><img src="assets/featured/sound-reactive-led-spheres.svg" width="400" alt="sound-reactive-led-spheres" /></a>
 </p>
 
 ## 📊 GitHub stats
